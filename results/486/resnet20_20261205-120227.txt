@@ -1,0 +1,62 @@
+cnnrun - generic CNN inference for the 486
+[dbg] visualizer attached (resnet20)
+[dbg] model: 32 ops, 277540 weights (1084.1 KB), 5 buffers x 16384 floats
+[dbg] weight checksum -711.074296
+[dbg] 40.82M MACs per image
+[dbg] random sample of 100 from 100, seed 1 (repeat with -s 1)
+[dbg] running 100 images, EXPECT.BIN found
+
+[dbg] image 0 logits (first 10): -4.2204 0.1658 -0.3022 3.5831 0.1760 -2.4285 -4.2932 1.2199 -4.9326 -2.3440
+    10/100  acc 80.0%  elapsed 683s
+    20/100  acc 60.0%  elapsed 1367s
+    30/100  acc 53.3%  elapsed 2202s
+    40/100  acc 52.5%  elapsed 2886s
+    50/100  acc 54.0%  elapsed 3569s
+    60/100  acc 58.3%  elapsed 4253s
+    70/100  acc 57.1%  elapsed 4936s
+    80/100  acc 60.0%  elapsed 5619s
+    90/100  acc 58.9%  elapsed 6301s
+   100/100  acc 59.0%  elapsed 6984s
+
+=== results ===
+images:       100
+correct:      59 (59.00%)
+vs PyTorch:   0 mismatches
+wall time:    6984.2 s total, 69.84 s/image
+compute only: 6980.4 s total, 69.80 s/image, 0.585M MAC/s
+cpu time:     5527.0 s total, 55.27 s/image (this process only)
+
+per-op (avg per image):
+  #   op       out-shape         MACs        ms      %   cyc/MAC@33MHz
+  0   conv     16x32x32        442368    1259.4    1.8     94.0
+  1   conv     16x32x32       2359296    5605.8    8.0     78.4
+  2   conv     16x32x32       2359296    4160.6    6.0     58.2
+  3   add      16x32x32             0      46.7    0.1
+  4   conv     16x32x32       2359296    4110.8    5.9     57.5
+  5   conv     16x32x32       2359296    3887.4    5.6     54.4
+  6   add      16x32x32             0      40.8    0.1
+  7   conv     16x32x32       2359296    3950.5    5.7     55.3
+  8   conv     16x32x32       2359296    3989.5    5.7     55.8
+  9   add      16x32x32             0      44.9    0.1
+  10  conv     32x16x16       1179648    2259.2    3.2     63.2
+  11  conv     32x16x16       2359296    3769.6    5.4     52.7
+  12  conv     32x16x16        131072     686.7    1.0    172.9
+  13  add      32x16x16             0      39.8    0.1
+  14  conv     32x16x16       2359296    3866.1    5.5     54.1
+  15  conv     32x16x16       2359296    3763.0    5.4     52.6
+  16  add      32x16x16             0      20.4    0.0
+  17  conv     32x16x16       2359296    3795.9    5.4     53.1
+  18  conv     32x16x16       2359296    3774.8    5.4     52.8
+  19  add      32x16x16             0      18.9    0.0
+  20  conv     64x8x8         1179648    2038.4    2.9     57.0
+  21  conv     64x8x8         2359296    3563.7    5.1     49.8
+  22  conv     64x8x8          131072     626.5    0.9    157.7
+  23  add      64x8x8               0      18.6    0.0
+  24  conv     64x8x8         2359296    3655.1    5.2     51.1
+  25  conv     64x8x8         2359296    3560.3    5.1     49.8
+  26  add      64x8x8               0      15.0    0.0
+  27  conv     64x8x8         2359296    3623.7    5.2     50.7
+  28  conv     64x8x8         2359296    3583.6    5.1     50.1
+  29  add      64x8x8               0      13.0    0.0
+  30  gap      64x1x1               0       2.4    0.0
+  31  fc       100x1x1           6400       7.3    0.0     37.9

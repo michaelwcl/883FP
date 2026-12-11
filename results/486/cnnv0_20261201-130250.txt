@@ -1,0 +1,21 @@
+cnn - CNN v0, tiny MNIST CNN for the 486
+viz: 486 keyboard: /dev/input/event0
+viz: using the video BIOS 8x8 font at C576B
+[dbg] weights: 5994 floats (23976 bytes), checksum -37.305149
+[dbg] visualizer attached
+[dbg] random sample of 200 from 200, seed 1804649850 (repeat with -s 1804649850)
+[dbg] running 200 images, EXPECT.BIN found
+
+[dbg] image 0 logits: 10.0371 -14.4735 -1.8236 -11.0270 -7.9551 -7.3874 -2.4735 -5.1107 -5.6800 -1.1404
+    50/200  acc 100.0%  elapsed 33.9s
+   100/200  acc 99.0%  elapsed 67.9s
+   150/200  acc 99.3%  elapsed 102.0s
+   200/200  acc 99.5%  elapsed 136.7s
+
+=== results ===
+images:       200
+correct:      199 (99.50%)
+vs PyTorch:   0 mismatches
+wall time:    136.69 s total, 0.683 s/image
+compute only: 134.30 s total, 0.672 s/image, 1.49 images/s
+cpu time:     72.42 s total, 0.362 s/image (this process only)

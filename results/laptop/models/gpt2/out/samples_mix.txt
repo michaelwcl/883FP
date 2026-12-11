@@ -1,0 +1,49 @@
+vocabulary ranked by mix: 41408 distinct tokens seen
+
+=== unquantized
+  > Hello, my name is Erika, and I am a beautiful, handsome woman. I am the person that has always been there for you.   I will never stop smiling. I will never stop smiling like a man
+  > My favorite thing to do on the weekend is to go out and play some ping pong. I usually have a few cups of tea in my fridge before bedtime.  You can follow me on Twitter @gordonholmes, or
+  > Once upon a time, there was a little robot who would do everything for you, who would help you to be better, and that would help you to become stronger and better. And that's what you'll always find in my life. A lot of
+  > The best way to learn a new language is to learn the language. The key is to learn it through a practice of study and study of the language. As the beginner, you'll learn how to write the language and how to teach it to
+  > The old computer in the basement, which had been used for security purposes for almost 40 years, had a lot of problems, but the new ones were even better. One of the biggest problems was that the old computer that was the
+  > I didn't think I would ever say this, but I'm going to say it a lot. I've been a lot more concerned about what's going to happen in the future. I have a lot of work to do. I'm sure it's
+
+=== 4-bit g32, today's GPT2.BIN
+  > Hello, my name is Mike.  I am a real-life person who works on the TV show The Simpsons.  I've been involved in several games, including Super Smash Bros. and Call of Duty.
+  > My favorite thing to do on the weekend is just to take my kids out to the beach. They really want to see your car and you're just like, 'That's cool!'"  In the video, which was posted Thursday, K
+  > Once upon a time, there was a little robot who could take care of the tasks when the time came. However, there were those who had no idea what it was doing and couldn't get their hands on it.  The robot in the first
+  > The best way to learn a new language is to learn the language you are applying for. There are many languages to choose from. Some of the most popular ones are German, French, Italian, Japanese, Chinese, English, German – and a
+  > The old computer in the basement is the old computer in the dining room, the old computer in the living room and all of the other computers. I want to be able to share them with everyone. I want to go to work
+  > I didn't think I would ever say this, but that's not how I think about it. I don't think there is this thing about it. It's like the word "socially sanctioned." If you're a person who likes to think
+
+=== 24K vocab, drop L1 L3
+  > Hello, my name is Brian.  I am looking for a job at the local authority to have you to a job, so you have your name on our website and to know you are our representative there of a job
+  > My favorite thing to do on the weekend is to go out to the beach one day. I will say the beach will feel more of a cold breeze when the sun sets on.   Wash & Tuna will be coming here this Sunday
+  > Once upon a time, there was a little robot who had been on the spot of mine, but then he got on again and my friend, the other, came to the spot of mine, and he did not go, but I told all the time
+  > The best way to learn a new language is to learn the language of your friend. You learn it because you want it to be useful to be useful to have the language of your friend, so that you are able to be able (or have
+  > The old computer in the basement is the computer that you have lost every time you want to go to school today."   This was one of the reasons I was in the office and needed some help with the computer: I'm
+  > I didn't think I would ever say this, but I'm sure I'm sure I'm sure the world is wrong and that he was just right, that he didn't deserve to be there for it, that he was just wrong, you know,
+
+=== 16K vocab, drop L1
+  > Hello, my name is Rufus, and I am a man of faith."  "And why do you believe?"  "Because I am here, Rufus, because I am here," he said
+  > My favorite thing to do on the weekend is get a couple of these on site. The first is really cheap to get out of your house. I got this for my friend's dog that is just too scared to eat it. We will need
+  > Once upon a time, there was a little robot who managed to navigate through the streets of Baltimore, but now you are here because you like to be there. You like to spend your time at home, go outside with friends, and drive the bus back
+  > The best way to learn a new language is to study the language. This takes work, dedication, creativity, and patience while working towards your goal." —Alicia Gómez, Mónica University  You Can't Get
+  > The old computer in the basement, the one that was the place where you couldn't call up anything else and go find it?" He said that as they both sat back down.  "I haven't. No one did
+  > I didn't think I would ever say this, but that's just me. And because I was.  You know what happens when people say it like that. It means that you can't be an idiot like me.  (Listen,
+
+=== 12K vocab, drop L1
+  > Hello, my name is Eric.  "  "I was just kidding."  That was a lot of time, my brother couldn't even say anything at all.  "I will see you at
+  > My favorite thing to do on the weekend is to get the car to go before you go to bed. The only time I would say is when I need to be ready for work because I can't do that. That's when people will get
+  > Once upon a time, there was a little robot who had been the only one that seemed to know how to handle a computer program so I took it up and built the machine I was going to have to learn a little bit of programming. That was how
+  > The best way to learn a new language is to learn the language. I'd say it's about 80% of what my friends say about it, but there's ancilla in it for about 5%.  I guess a lot of
+  > The old computer in the basement was a computer with a lot of money, but it was all just for me," says Mr. Burch, who worked at the old computer shop that supplied his father moved to take home. "
+  > I didn't think I would ever say this, but that's the way it is. I've been there," he said, looking around at his teammates and thinking of how they would have handled him differently.  "I think when there's nothing
+
+=== 8K vocab, drop L1
+  > Hello, my name is Alex. You are my son. I am your sister. And I have given you the power to do whatever you want with me. So, if you have anything to say, please leave it at
+  > My favorite thing to do on the weekend is to take my kids to a sports game and I love it!"  Wish to have the kids on their team but I can't get enough of it!  I would always tell my
+  > Once upon a time, there was a little robot who could take care of the things that needed to be done. It was the "Sneaker" that I was using to do this."  She's been a regular for most of my life
+  > The best way to learn a new language is to learn a new language and study it."  (See my post titled "Why English is so bad for my son?")  This is how my son learned English. This is how
+  > The old computer in the basement is the same one that we used to send mail to kids when we had so many computers. But it wasn't a digital one. There was nothing. I used to look at the original computer to
+  > I didn't think I would ever say this, but if you want to be a successful football player, you need to be a little bit like the guys in that video, where they're going to call you the guy who's going to put you up

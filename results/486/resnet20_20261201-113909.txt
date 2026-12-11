@@ -1,0 +1,12 @@
+cnnrun - generic CNN inference for the 486
+viz: 486 keyboard: /dev/input/event0
+viz: using the video BIOS 8x8 font at C576B
+[dbg] visualizer attached (resnet20)
+[dbg] model: 32 ops, 277540 weights (1084.1 KB), 5 buffers x 16384 floats
+[dbg] weight checksum -711.074296
+[dbg] 40.82M MACs per image
+[dbg] random sample of 100 from 100, seed 1836495326 (repeat with -s 1836495326)
+[dbg] running 100 images, EXPECT.BIN found
+
+[dbg] image 0 logits (first 10): 1.2735 -3.2821 -6.8368 -0.4148 2.5439 -4.9970 -4.9587 -0.6557 -0.6427 -5.4870
+    10/100  acc 80.0%  elapsed 719s

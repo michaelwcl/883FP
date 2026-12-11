@@ -1,0 +1,26 @@
+lenet5 - LeNet-5 MNIST inference for the 486
+[dbg] weights: 61706 floats (246824 bytes), checksum -164.646281
+[dbg] images: 200, EXPECT.BIN found
+[dbg] random sample of 200 from 200, seed 1 (repeat with -s 1)
+[dbg] running 200 images
+
+[dbg] image 0 logits: 2.6591 -15.2168 -8.8943 -7.8133 -3.7719 1.3736 16.6020 -11.7954 -0.9347 -5.4186
+    50/200  acc 100.0%  elapsed 22.0s
+   100/200  acc 100.0%  elapsed 43.8s
+   150/200  acc 100.0%  elapsed 65.5s
+   200/200  acc 100.0%  elapsed 87.2s
+
+=== results ===
+images:       200
+correct:      200 (100.00%)
+vs PyTorch:   0 mismatches
+wall time:    87.25 s total, 0.436 s/image
+compute only: 86.13 s total, 0.431 s/image, 2.32 images/s
+cpu time:     87.16 s total, 0.436 s/image (this process only)
+
+per-layer (avg per image):
+  conv1    129.15 ms   30.0%
+  pool1      4.11 ms    1.0%
+  conv2    237.12 ms   55.1%
+  pool2      1.55 ms    0.4%
+  fc1-3     58.20 ms   13.5%

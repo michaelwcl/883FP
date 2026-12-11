@@ -1,0 +1,90 @@
+chatrun - chat model, int8 (per-row scales) weights, low rank, fp32 math
+[dbg] 2 layers, 6 heads, width 384, vocab 4096, local window 256 (mask 0), rank 32
+[dbg] prompt 9 tokens, 32 steps, EXPECT.BIN found
+
+<|user|> Hi! How are you today?<|bot|>
+[dbg] prompt token 0: 0.6s (cpu 0.6s)
+
+[dbg] prompt token 1: 0.6s (cpu 0.6s)
+
+[dbg] prompt token 2: 0.6s (cpu 0.6s)
+
+[dbg] prompt token 3: 0.6s (cpu 0.6s)
+
+[dbg] prompt token 4: 0.6s (cpu 0.6s)
+
+[dbg] prompt token 5: 0.6s (cpu 0.6s)
+
+[dbg] prompt token 6: 0.6s (cpu 0.6s)
+
+[dbg] prompt token 7: 0.6s (cpu 0.6s)
+ I
+[dbg] step 0: token 264, 0.8s (cpu 0.8s)
+'m
+[dbg] step 1: token 309, 0.8s (cpu 0.8s)
+ doing
+[dbg] step 2: token 508, 0.8s (cpu 0.8s)
+ well
+[dbg] step 3: token 637, 0.8s (cpu 0.8s)
+,
+[dbg] step 4: token 15, 0.8s (cpu 0.8s)
+ thank
+[dbg] step 5: token 631, 0.8s (cpu 0.8s)
+ you
+[dbg] step 6: token 271, 0.8s (cpu 0.8s)
+.
+[dbg] step 7: token 17, 0.8s (cpu 0.8s)
+ How
+[dbg] step 8: token 545, 0.8s (cpu 0.8s)
+ about
+[dbg] step 9: token 372, 0.8s (cpu 0.8s)
+ you
+[dbg] step 10: token 271, 0.8s (cpu 0.8s)
+?
+[dbg] step 11: token 34, 0.8s (cpu 0.8s)
+<|end|>
+[dbg] step 12: token 3, 0.8s (cpu 0.8s)
+<|user|>
+[dbg] step 13: token 1, 0.8s (cpu 0.8s)
+ I
+[dbg] step 14: token 264, 0.8s (cpu 0.8s)
+'m
+[dbg] step 15: token 309, 0.8s (cpu 0.8s)
+ doing
+[dbg] step 16: token 508, 0.8s (cpu 0.8s)
+ well
+[dbg] step 17: token 637, 0.8s (cpu 0.8s)
+,
+[dbg] step 18: token 15, 0.8s (cpu 0.8s)
+ thanks
+[dbg] step 19: token 890, 0.8s (cpu 0.8s)
+.
+[dbg] step 20: token 17, 0.8s (cpu 0.8s)
+ So
+[dbg] step 21: token 463, 0.8s (cpu 0.8s)
+,
+[dbg] step 22: token 15, 1.4s (cpu 0.9s)
+ what
+[dbg] step 23: token 368, 1.2s (cpu 0.8s)
+'s
+[dbg] step 24: token 293, 0.8s (cpu 0.8s)
+ new
+[dbg] step 25: token 576, 0.8s (cpu 0.8s)
+ with
+[dbg] step 26: token 376, 0.8s (cpu 0.8s)
+ you
+[dbg] step 27: token 271, 0.8s (cpu 0.8s)
+?
+[dbg] step 28: token 34, 0.8s (cpu 0.8s)
+<|bot|>
+[dbg] step 29: token 2, 1.3s (cpu 0.9s)
+ Not
+[dbg] step 30: token 726, 0.8s (cpu 0.8s)
+ much
+[dbg] step 31: token 473, 0.8s (cpu 0.8s)
+
+
+=== results ===
+vs PyTorch:   0 of 32 tokens differ, first-step logits max |diff| 1.53e-05
+wall time:    0.8 s/token
+cpu time:     0.8 s/token (this process only)

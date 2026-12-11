@@ -1,0 +1,7 @@
+module types: ['Conv1D', 'Dropout', 'Embedding', 'GPT2Attention', 'GPT2Block', 'GPT2LMHeadModel', 'GPT2MLP', 'GPT2Model', 'LayerNorm', 'Linear', 'ModuleList', 'NewGELUActivation']
+none      ppl     33.64
+wte       ppl    800.03   worst: transformer.wte (50257, 768) 10.1%
+wpe       ppl     33.70   worst: transformer.wpe (1024, 768) 8.2%
+attn      ppl     34.96   worst: transformer.h.0.attn.c_attn (768, 2304) 10.6%, transformer.h.2.attn.c_attn (768, 2304) 10.1%, transformer.h.1.attn.c_proj (768, 768) 10.1%
+mlp       ppl     35.23   worst: transformer.h.0.mlp.c_proj (3072, 768) 10.9%, transformer.h.2.mlp.c_proj (3072, 768) 10.9%, transformer.h.11.mlp.c_proj (3072, 768) 10.8%
+all       ppl    877.66   worst: transformer.h.0.mlp.c_proj (3072, 768) 10.9%, transformer.h.2.mlp.c_proj (3072, 768) 10.9%, transformer.h.11.mlp.c_proj (3072, 768) 10.8%

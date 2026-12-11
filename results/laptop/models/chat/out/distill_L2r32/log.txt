@@ -1,0 +1,72 @@
+step 100/6000  ce 4.967  kl 2.389  lr 9.99e-04  82K tok/s  0.3 min, ~20 min left
+step 200/6000  ce 3.632  kl 1.982  lr 2.00e-03  84K tok/s  0.7 min, ~19 min left
+step 300/6000  ce 3.335  kl 1.714  lr 1.99e-03  83K tok/s  1.0 min, ~19 min left
+step 400/6000  ce 3.159  kl 1.609  lr 1.98e-03  83K tok/s  1.3 min, ~18 min left
+step 500/6000  ce 3.097  kl 1.528  lr 1.97e-03  83K tok/s  1.6 min, ~18 min left
+  validation loss 3.045  reply: " I'm doing well, thanks for asking. How about you?"  (best, saved)
+step 600/6000  ce 3.002  kl 1.434  lr 1.96e-03  82K tok/s  2.0 min, ~18 min left
+step 700/6000  ce 2.952  kl 1.440  lr 1.94e-03  87K tok/s  2.3 min, ~17 min left
+step 800/6000  ce 2.924  kl 1.377  lr 1.92e-03  87K tok/s  2.6 min, ~16 min left
+step 900/6000  ce 2.920  kl 1.394  lr 1.90e-03  87K tok/s  2.9 min, ~16 min left
+step 1000/6000  ce 2.881  kl 1.370  lr 1.88e-03  87K tok/s  3.2 min, ~16 min left
+  validation loss 2.856  reply: " I'm doing well, thank you. How are you?"  (best, saved)
+step 1100/6000  ce 2.816  kl 1.264  lr 1.85e-03  84K tok/s  3.6 min, ~16 min left
+step 1200/6000  ce 2.842  kl 1.280  lr 1.83e-03  87K tok/s  3.9 min, ~15 min left
+step 1300/6000  ce 2.798  kl 1.263  lr 1.80e-03  87K tok/s  4.2 min, ~15 min left
+step 1400/6000  ce 2.793  kl 1.265  lr 1.77e-03  87K tok/s  4.5 min, ~14 min left
+step 1500/6000  ce 2.756  kl 1.212  lr 1.74e-03  87K tok/s  4.8 min, ~14 min left
+  validation loss 2.781  reply: " I'm doing well, thank you. I'm just enjoying the weather."  (best, saved)
+step 1600/6000  ce 2.782  kl 1.231  lr 1.70e-03  84K tok/s  5.1 min, ~14 min left
+step 1700/6000  ce 2.749  kl 1.246  lr 1.67e-03  87K tok/s  5.4 min, ~14 min left
+step 1800/6000  ce 2.740  kl 1.167  lr 1.63e-03  87K tok/s  5.8 min, ~13 min left
+step 1900/6000  ce 2.698  kl 1.226  lr 1.59e-03  87K tok/s  6.1 min, ~13 min left
+step 2000/6000  ce 2.710  kl 1.197  lr 1.55e-03  87K tok/s  6.4 min, ~13 min left
+  validation loss 2.716  reply: " I'm doing well, thank you. How about you?"  (best, saved)
+step 2100/6000  ce 2.713  kl 1.173  lr 1.51e-03  84K tok/s  6.7 min, ~13 min left
+step 2200/6000  ce 2.684  kl 1.201  lr 1.47e-03  87K tok/s  7.0 min, ~12 min left
+step 2300/6000  ce 2.705  kl 1.153  lr 1.42e-03  87K tok/s  7.3 min, ~12 min left
+step 2400/6000  ce 2.720  kl 1.146  lr 1.38e-03  87K tok/s  7.7 min, ~11 min left
+step 2500/6000  ce 2.679  kl 1.140  lr 1.33e-03  87K tok/s  8.0 min, ~11 min left
+  validation loss 2.676  reply: " I'm doing well, thank you. How about you?"  (best, saved)
+step 2600/6000  ce 2.671  kl 1.152  lr 1.29e-03  84K tok/s  8.3 min, ~11 min left
+step 2700/6000  ce 2.678  kl 1.130  lr 1.24e-03  87K tok/s  8.6 min, ~10 min left
+step 2800/6000  ce 2.641  kl 1.139  lr 1.19e-03  87K tok/s  8.9 min, ~10 min left
+step 2900/6000  ce 2.622  kl 1.105  lr 1.15e-03  87K tok/s  9.2 min, ~10 min left
+step 3000/6000  ce 2.632  kl 1.125  lr 1.10e-03  87K tok/s  9.6 min, ~9 min left
+  validation loss 2.646  reply: " I'm doing well, thank you. How are you?"  (best, saved)
+step 3100/6000  ce 2.634  kl 1.133  lr 1.05e-03  84K tok/s  9.9 min, ~9 min left
+step 3200/6000  ce 2.620  kl 1.132  lr 1.01e-03  87K tok/s  10.2 min, ~9 min left
+step 3300/6000  ce 2.634  kl 1.134  lr 9.59e-04  87K tok/s  10.5 min, ~8 min left
+step 3400/6000  ce 2.629  kl 1.122  lr 9.13e-04  87K tok/s  10.8 min, ~8 min left
+step 3500/6000  ce 2.615  kl 1.088  lr 8.67e-04  87K tok/s  11.1 min, ~8 min left
+  validation loss 2.616  reply: " I'm doing well, thank you. How about you?"  (best, saved)
+step 3600/6000  ce 2.606  kl 1.084  lr 8.22e-04  84K tok/s  11.5 min, ~8 min left
+step 3700/6000  ce 2.592  kl 1.085  lr 7.77e-04  87K tok/s  11.8 min, ~7 min left
+step 3800/6000  ce 2.605  kl 1.077  lr 7.34e-04  87K tok/s  12.1 min, ~7 min left
+step 3900/6000  ce 2.612  kl 1.096  lr 6.91e-04  87K tok/s  12.4 min, ~7 min left
+step 4000/6000  ce 2.611  kl 1.105  lr 6.50e-04  87K tok/s  12.7 min, ~6 min left
+  validation loss 2.589  reply: " I'm doing well, thank you. How about you?"  (best, saved)
+step 4100/6000  ce 2.581  kl 1.069  lr 6.10e-04  84K tok/s  13.0 min, ~6 min left
+step 4200/6000  ce 2.578  kl 1.034  lr 5.71e-04  87K tok/s  13.4 min, ~6 min left
+step 4300/6000  ce 2.566  kl 1.066  lr 5.34e-04  87K tok/s  13.7 min, ~5 min left
+step 4400/6000  ce 2.555  kl 1.059  lr 4.98e-04  87K tok/s  14.0 min, ~5 min left
+step 4500/6000  ce 2.589  kl 1.096  lr 4.64e-04  87K tok/s  14.3 min, ~5 min left
+  validation loss 2.569  reply: " I'm doing well, thank you. How about you?"  (best, saved)
+step 4600/6000  ce 2.578  kl 1.093  lr 4.31e-04  84K tok/s  14.6 min, ~5 min left
+step 4700/6000  ce 2.526  kl 1.024  lr 4.01e-04  87K tok/s  14.9 min, ~4 min left
+step 4800/6000  ce 2.570  kl 1.054  lr 3.72e-04  87K tok/s  15.2 min, ~4 min left
+step 4900/6000  ce 2.570  kl 1.061  lr 3.45e-04  87K tok/s  15.6 min, ~3 min left
+step 5000/6000  ce 2.515  kl 0.998  lr 3.21e-04  87K tok/s  15.9 min, ~3 min left
+  validation loss 2.552  reply: " I'm doing well, thank you. How are you?"  (best, saved)
+step 5100/6000  ce 2.557  kl 1.032  lr 2.98e-04  84K tok/s  16.2 min, ~3 min left
+step 5200/6000  ce 2.522  kl 1.030  lr 2.78e-04  87K tok/s  16.5 min, ~3 min left
+step 5300/6000  ce 2.539  kl 1.045  lr 2.60e-04  87K tok/s  16.8 min, ~2 min left
+step 5400/6000  ce 2.555  kl 1.090  lr 2.44e-04  87K tok/s  17.1 min, ~2 min left
+step 5500/6000  ce 2.569  kl 1.086  lr 2.31e-04  87K tok/s  17.5 min, ~2 min left
+  validation loss 2.540  reply: " I'm doing well, thank you. How are you?"  (best, saved)
+step 5600/6000  ce 2.554  kl 1.054  lr 2.20e-04  84K tok/s  17.8 min, ~1 min left
+step 5700/6000  ce 2.530  kl 0.961  lr 2.11e-04  87K tok/s  18.1 min, ~1 min left
+step 5800/6000  ce 2.563  kl 1.048  lr 2.05e-04  87K tok/s  18.4 min, ~1 min left
+step 5900/6000  ce 2.518  kl 0.991  lr 2.01e-04  87K tok/s  18.7 min, ~0 min left
+step 6000/6000  ce 2.541  kl 1.030  lr 2.00e-04  87K tok/s  19.0 min, ~0 min left
+  validation loss 2.536  reply: " I'm doing well, thank you. How about you?"  (best, saved)

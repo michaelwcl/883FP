@@ -1,0 +1,65 @@
+== fit_plain: cd /data/gpt2fit && ./gpt2run -v -s
+Thu Dec 10 20:17:11 UTC 2026
+6.12.119
+model name	: 486 DX/2
+--- before
+              total        used        free      shared  buff/cache   available
+Mem:          59792        5432       52876           4        1484       52132
+Swap:         32756        1296       31460
+gpt2run - GPT-2, 4-bit weights (groups: layers 128, head 32, embeddings 32; 8 fp16 wte columns), fp32 math
+[dbg] 11 layers, 12 heads, width 768, vocab 50257 (output head 16384), GPT2.BIN 45.6 MiB + EMB.BIN on disk
+[dbg] kernel: plain (-s)
+[dbg] locked in RAM: GPT2.BIN 45.6 MiB + KV cache 1.4 MiB (43 s to read in)
+[dbg] prompt 5 tokens, 16 steps, EXPECT.BIN found
+
+Hello, my name is
+[dbg] prompt token 0: 41.5s (cpu 41.4s)
+
+[dbg] prompt token 1: 41.5s (cpu 41.4s)
+
+[dbg] prompt token 2: 41.5s (cpu 41.4s)
+
+[dbg] prompt token 3: 41.5s (cpu 41.5s)
+ John
+[dbg] step 0: token 1757, 48.4s (cpu 48.4s)
+.
+[dbg] step 1: token 13, 48.4s (cpu 48.4s)
+ I
+[dbg] step 2: token 314, 48.7s (cpu 48.7s)
+ am
+[dbg] step 3: token 716, 48.4s (cpu 48.4s)
+ a
+[dbg] step 4: token 257, 48.4s (cpu 48.4s)
+ member
+[dbg] step 5: token 2888, 48.4s (cpu 48.4s)
+ of
+[dbg] step 6: token 286, 48.5s (cpu 48.4s)
+ the
+[dbg] step 7: token 262, 48.5s (cpu 48.4s)
+ American
+[dbg] step 8: token 1605, 48.5s (cpu 48.4s)
+ Legion
+[dbg] step 9: token 15778, 48.5s (cpu 48.5s)
+.
+[dbg] step 10: token 13, 48.5s (cpu 48.5s)
+ I
+[dbg] step 11: token 314, 48.5s (cpu 48.5s)
+ am
+[dbg] step 12: token 716, 48.5s (cpu 48.5s)
+ a
+[dbg] step 13: token 257, 48.5s (cpu 48.5s)
+ member
+[dbg] step 14: token 2888, 48.5s (cpu 48.5s)
+ of
+[dbg] step 15: token 286, 48.5s (cpu 48.5s)
+
+
+=== results ===
+vs PyTorch:   0 of 16 tokens differ, first-step logits max |diff| 3.05e-05
+wall time:    48.5 s/token (16 tokens)
+cpu time:     48.5 s/token (this process only)
+--- after
+              total        used        free      shared  buff/cache   available
+Mem:          59792        4664        6968           0       48160       52316
+Swap:         32756        1296       31460
+Thu Dec 10 20:33:40 UTC 2026

@@ -1,0 +1,98 @@
+tsrun - TinyStories baseline (fp16 weights, fp32 math)
+[dbg] 8 layers, 16 heads, width 128, vocab 50257, local window 256 (mask 0xaa)
+[dbg] prompt 13 tokens, 32 steps, EXPECT.BIN found
+
+Once upon a time, there was a little girl named Lily.
+[dbg] prompt token 0: 5.9s (cpu 5.4s)
+
+[dbg] prompt token 1: 2.4s (cpu 2.2s)
+
+[dbg] prompt token 2: 2.2s (cpu 2.2s)
+
+[dbg] prompt token 3: 2.3s (cpu 2.2s)
+
+[dbg] prompt token 4: 2.2s (cpu 2.2s)
+
+[dbg] prompt token 5: 2.2s (cpu 2.2s)
+
+[dbg] prompt token 6: 2.2s (cpu 2.2s)
+
+[dbg] prompt token 7: 2.3s (cpu 2.3s)
+
+[dbg] prompt token 8: 2.4s (cpu 2.3s)
+
+[dbg] prompt token 9: 2.3s (cpu 2.3s)
+
+[dbg] prompt token 10: 2.4s (cpu 2.4s)
+
+[dbg] prompt token 11: 2.4s (cpu 2.3s)
+ She
+[dbg] step 0: token 1375, 23.5s (cpu 22.7s)
+ loved
+[dbg] step 1: token 6151, 10.6s (cpu 10.5s)
+ to
+[dbg] step 2: token 284, 10.5s (cpu 10.5s)
+ play
+[dbg] step 3: token 711, 10.6s (cpu 10.6s)
+ outside
+[dbg] step 4: token 2354, 10.6s (cpu 10.6s)
+ in
+[dbg] step 5: token 287, 10.6s (cpu 10.6s)
+ the
+[dbg] step 6: token 262, 10.6s (cpu 10.6s)
+ sunshine
+[dbg] step 7: token 34488, 10.6s (cpu 10.6s)
+.
+[dbg] step 8: token 13, 10.6s (cpu 10.6s)
+ One
+[dbg] step 9: token 1881, 10.6s (cpu 10.6s)
+ day
+[dbg] step 10: token 1110, 10.6s (cpu 10.6s)
+,
+[dbg] step 11: token 11, 10.6s (cpu 10.6s)
+ she
+[dbg] step 12: token 673, 10.6s (cpu 10.6s)
+ saw
+[dbg] step 13: token 2497, 10.6s (cpu 10.6s)
+ a
+[dbg] step 14: token 257, 10.6s (cpu 10.6s)
+ big
+[dbg] step 15: token 1263, 10.6s (cpu 10.6s)
+,
+[dbg] step 16: token 11, 10.6s (cpu 10.6s)
+ red
+[dbg] step 17: token 2266, 10.6s (cpu 10.6s)
+ ball
+[dbg] step 18: token 2613, 10.6s (cpu 10.6s)
+ in
+[dbg] step 19: token 287, 10.6s (cpu 10.6s)
+ the
+[dbg] step 20: token 262, 10.6s (cpu 10.6s)
+ sky
+[dbg] step 21: token 6766, 10.6s (cpu 10.6s)
+.
+[dbg] step 22: token 13, 10.6s (cpu 10.6s)
+ She
+[dbg] step 23: token 1375, 10.6s (cpu 10.6s)
+ wanted
+[dbg] step 24: token 2227, 10.6s (cpu 10.6s)
+ to
+[dbg] step 25: token 284, 10.7s (cpu 10.6s)
+ play
+[dbg] step 26: token 711, 10.7s (cpu 10.7s)
+ with
+[dbg] step 27: token 351, 10.7s (cpu 10.7s)
+ it
+[dbg] step 28: token 340, 10.7s (cpu 10.7s)
+,
+[dbg] step 29: token 11, 10.7s (cpu 10.7s)
+ but
+[dbg] step 30: token 475, 10.7s (cpu 10.7s)
+ it
+[dbg] step 31: token 340, 10.7s (cpu 10.7s)
+
+
+=== results ===
+vs PyTorch:   0 of 32 tokens differ, first-step logits max |diff| 3.81e-05
+wall time:    11.0 s/token
+cpu time:     11.0 s/token (this process only)

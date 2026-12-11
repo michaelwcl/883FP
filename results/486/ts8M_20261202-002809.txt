@@ -1,0 +1,50 @@
+tsrun - TinyStories baseline (fp16 weights, fp32 math)
+[dbg] 8 layers, 16 heads, width 256, vocab 50257, local window 256 (mask 0xaa)
+[dbg] prompt 13 tokens, 8 steps, EXPECT.BIN found
+
+Once upon a time, there was a little girl named Lily.
+[dbg] prompt token 0: 22.4s (cpu 18.8s)
+
+[dbg] prompt token 1: 8.3s (cpu 8.2s)
+
+[dbg] prompt token 2: 8.2s (cpu 8.2s)
+
+[dbg] prompt token 3: 8.5s (cpu 8.2s)
+
+[dbg] prompt token 4: 8.2s (cpu 8.2s)
+
+[dbg] prompt token 5: 8.2s (cpu 8.2s)
+
+[dbg] prompt token 6: 8.2s (cpu 8.2s)
+
+[dbg] prompt token 7: 8.2s (cpu 8.2s)
+
+[dbg] prompt token 8: 8.3s (cpu 8.2s)
+
+[dbg] prompt token 9: 8.3s (cpu 8.2s)
+
+[dbg] prompt token 10: 8.4s (cpu 8.2s)
+
+[dbg] prompt token 11: 8.4s (cpu 8.2s)
+ She
+[dbg] step 0: token 1375, 51.9s (cpu 49.2s)
+ loved
+[dbg] step 1: token 6151, 66.8s (cpu 59.7s)
+ to
+[dbg] step 2: token 284, 66.1s (cpu 59.4s)
+ play
+[dbg] step 3: token 711, 65.5s (cpu 59.4s)
+ outside
+[dbg] step 4: token 2354, 65.3s (cpu 59.1s)
+ in
+[dbg] step 5: token 287, 65.7s (cpu 59.2s)
+ the
+[dbg] step 6: token 262, 65.6s (cpu 58.8s)
+ park
+[dbg] step 7: token 3952, 64.7s (cpu 58.7s)
+
+
+=== results ===
+vs PyTorch:   0 of 8 tokens differ, first-step logits max |diff| 2.19e-05
+wall time:    63.9 s/token
+cpu time:     57.9 s/token (this process only)

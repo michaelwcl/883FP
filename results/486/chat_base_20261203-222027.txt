@@ -1,0 +1,42 @@
+chatrun - chat model baseline (fp16 weights, fp32 math)
+[dbg] 8 layers, 6 heads, width 384, vocab 4096, local window 256 (mask 0)
+[dbg] prompt 9 tokens, 8 steps, EXPECT.BIN found
+
+<|user|> Hi! How are you today?<|bot|>
+[dbg] prompt token 0: 51.5s (cpu 46.0s)
+
+[dbg] prompt token 1: 27.3s (cpu 25.4s)
+
+[dbg] prompt token 2: 19.9s (cpu 19.8s)
+
+[dbg] prompt token 3: 19.8s (cpu 19.7s)
+
+[dbg] prompt token 4: 20.3s (cpu 19.8s)
+
+[dbg] prompt token 5: 19.9s (cpu 19.7s)
+
+[dbg] prompt token 6: 19.7s (cpu 19.7s)
+
+[dbg] prompt token 7: 19.9s (cpu 19.8s)
+ I
+[dbg] step 0: token 264, 25.6s (cpu 24.8s)
+'m
+[dbg] step 1: token 309, 47.7s (cpu 42.5s)
+ doing
+[dbg] step 2: token 508, 54.8s (cpu 47.9s)
+ well
+[dbg] step 3: token 637, 54.7s (cpu 48.2s)
+,
+[dbg] step 4: token 15, 56.1s (cpu 49.3s)
+ thank
+[dbg] step 5: token 631, 56.3s (cpu 49.6s)
+ you
+[dbg] step 6: token 271, 57.1s (cpu 49.9s)
+.
+[dbg] step 7: token 17, 57.1s (cpu 49.6s)
+
+
+=== results ===
+vs PyTorch:   0 of 8 tokens differ, first-step logits max |diff| 6.91e-06
+wall time:    51.2 s/token
+cpu time:     45.2 s/token (this process only)

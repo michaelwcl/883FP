@@ -1,0 +1,29 @@
+lenet5 - LeNet-5 MNIST inference for the 486
+viz: 486 keyboard: /dev/input/event0
+viz: using the video BIOS 8x8 font at C576B
+[dbg] weights: 61706 floats (246824 bytes), checksum -164.646281
+[dbg] visualizer attached
+[dbg] images: 200, EXPECT.BIN found
+[dbg] random sample of 200 from 200, seed 1806485006 (repeat with -s 1806485006)
+[dbg] running 200 images
+
+[dbg] image 0 logits: -13.9788 -3.0213 -6.7327 15.8741 -9.1153 2.8050 -9.5184 -4.0210 0.8767 -1.2830
+    50/200  acc 100.0%  elapsed 42.2s
+   100/200  acc 100.0%  elapsed 84.4s
+   150/200  acc 100.0%  elapsed 126.9s
+   200/200  acc 100.0%  elapsed 169.0s
+
+=== results ===
+images:       200
+correct:      200 (100.00%)
+vs PyTorch:   0 mismatches
+wall time:    168.97 s total, 0.845 s/image
+compute only: 166.61 s total, 0.833 s/image, 1.20 images/s
+cpu time:     93.76 s total, 0.469 s/image (this process only)
+
+per-layer (avg per image):
+  conv1    207.53 ms   24.9%
+  pool1      8.13 ms    1.0%
+  conv2    484.06 ms   58.1%
+  pool2      3.13 ms    0.4%
+  fc1-3    129.11 ms   15.5%

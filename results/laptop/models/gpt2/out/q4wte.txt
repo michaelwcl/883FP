@@ -1,0 +1,8 @@
+largest final-state dims: 496:196.5, 430:98.5, 36:77.3, 314:34.7, 374:17.4, 442:7.5, 6:5.8, 703:4.2 | median 0.33
+input side only  ppl     33.62
+output side only ppl    795.99
+both,  0 fp16 cols ppl    800.03   (+0.00 MiB)
+both,  2 fp16 cols ppl     42.15   (+0.19 MiB)
+both,  4 fp16 cols ppl     34.77   (+0.38 MiB)
+both,  8 fp16 cols ppl     34.22   (+0.77 MiB)
+both, 16 fp16 cols ppl     33.98   (+1.53 MiB)

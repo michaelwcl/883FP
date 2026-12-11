@@ -1,0 +1,142 @@
+step 100/11800  loss 6.300  lr 1.62e-04  49K tok/s  0.6 min, ~65 min left
+step 200/11800  loss 4.274  lr 3.22e-04  49K tok/s  1.1 min, ~64 min left
+step 300/11800  loss 3.730  lr 4.82e-04  49K tok/s  1.7 min, ~64 min left
+step 400/11800  loss 3.339  lr 6.42e-04  49K tok/s  2.2 min, ~63 min left
+step 500/11800  loss 3.113  lr 8.00e-04  49K tok/s  2.8 min, ~63 min left
+  validation loss 2.992  sample: " I'm doing well, thanks for asking. How about you?"  (best, saved)
+step 600/11800  loss 2.889  lr 8.00e-04  42K tok/s  3.4 min, ~72 min left
+step 700/11800  loss 2.729  lr 7.99e-04  49K tok/s  4.0 min, ~62 min left
+step 800/11800  loss 2.628  lr 7.99e-04  49K tok/s  4.5 min, ~61 min left
+step 900/11800  loss 2.548  lr 7.98e-04  49K tok/s  5.1 min, ~60 min left
+step 1000/11800  loss 2.469  lr 7.97e-04  49K tok/s  5.6 min, ~60 min left
+  validation loss 2.440  sample: " I'm doing well, thank you. How are you?"  (best, saved)
+step 1100/11800  loss 2.367  lr 7.95e-04  42K tok/s  6.3 min, ~69 min left
+step 1200/11800  loss 2.357  lr 7.93e-04  49K tok/s  6.8 min, ~59 min left
+step 1300/11800  loss 2.289  lr 7.91e-04  49K tok/s  7.4 min, ~58 min left
+step 1400/11800  loss 2.259  lr 7.89e-04  49K tok/s  7.9 min, ~58 min left
+step 1500/11800  loss 2.191  lr 7.86e-04  49K tok/s  8.5 min, ~57 min left
+  validation loss 2.210  sample: " I'm doing well, thank you. How about you?"  (best, saved)
+step 1600/11800  loss 2.198  lr 7.83e-04  42K tok/s  9.1 min, ~66 min left
+step 1700/11800  loss 2.152  lr 7.80e-04  49K tok/s  9.7 min, ~56 min left
+step 1800/11800  loss 2.127  lr 7.77e-04  49K tok/s  10.2 min, ~55 min left
+step 1900/11800  loss 2.067  lr 7.73e-04  49K tok/s  10.8 min, ~55 min left
+step 2000/11800  loss 2.068  lr 7.69e-04  49K tok/s  11.4 min, ~54 min left
+  validation loss 2.077  sample: " I'm doing well, thank you. How are you?"  (best, saved)
+step 2100/11800  loss 2.061  lr 7.65e-04  41K tok/s  12.0 min, ~65 min left
+step 2200/11800  loss 2.012  lr 7.61e-04  49K tok/s  12.6 min, ~53 min left
+step 2300/11800  loss 2.017  lr 7.56e-04  49K tok/s  13.1 min, ~53 min left
+step 2400/11800  loss 2.026  lr 7.51e-04  49K tok/s  13.7 min, ~52 min left
+step 2500/11800  loss 1.972  lr 7.46e-04  49K tok/s  14.2 min, ~52 min left
+  validation loss 1.984  sample: " I'm doing well, thank you. How about you?"  (best, saved)
+step 2600/11800  loss 1.964  lr 7.40e-04  41K tok/s  14.9 min, ~61 min left
+step 2700/11800  loss 1.961  lr 7.35e-04  49K tok/s  15.5 min, ~50 min left
+step 2800/11800  loss 1.931  lr 7.29e-04  49K tok/s  16.0 min, ~50 min left
+step 2900/11800  loss 1.900  lr 7.23e-04  49K tok/s  16.6 min, ~49 min left
+step 3000/11800  loss 1.896  lr 7.16e-04  49K tok/s  17.1 min, ~49 min left
+  validation loss 1.919  sample: " I'm doing well, thank you. How are you?"  (best, saved)
+step 3100/11800  loss 1.900  lr 7.10e-04  41K tok/s  17.8 min, ~58 min left
+step 3200/11800  loss 1.881  lr 7.03e-04  49K tok/s  18.4 min, ~48 min left
+step 3300/11800  loss 1.889  lr 6.96e-04  49K tok/s  18.9 min, ~47 min left
+step 3400/11800  loss 1.877  lr 6.89e-04  49K tok/s  19.5 min, ~47 min left
+step 3500/11800  loss 1.852  lr 6.82e-04  49K tok/s  20.0 min, ~46 min left
+  validation loss 1.870  sample: " I'm doing well, thank you. How about you?"  (best, saved)
+step 3600/11800  loss 1.850  lr 6.74e-04  42K tok/s  20.7 min, ~53 min left
+step 3700/11800  loss 1.839  lr 6.67e-04  49K tok/s  21.2 min, ~45 min left
+step 3800/11800  loss 1.838  lr 6.59e-04  49K tok/s  21.8 min, ~44 min left
+step 3900/11800  loss 1.850  lr 6.51e-04  49K tok/s  22.3 min, ~44 min left
+step 4000/11800  loss 1.831  lr 6.43e-04  49K tok/s  22.9 min, ~43 min left
+  validation loss 1.825  sample: " I'm doing well, thank you. How are you?"  (best, saved)
+step 4100/11800  loss 1.806  lr 6.34e-04  42K tok/s  23.5 min, ~50 min left
+step 4200/11800  loss 1.796  lr 6.26e-04  49K tok/s  24.1 min, ~42 min left
+step 4300/11800  loss 1.778  lr 6.17e-04  49K tok/s  24.6 min, ~42 min left
+step 4400/11800  loss 1.769  lr 6.08e-04  49K tok/s  25.2 min, ~41 min left
+step 4500/11800  loss 1.791  lr 5.99e-04  49K tok/s  25.7 min, ~40 min left
+  validation loss 1.791  sample: " I'm doing well, thank you. How are you?"  (best, saved)
+step 4600/11800  loss 1.775  lr 5.90e-04  42K tok/s  26.4 min, ~46 min left
+step 4700/11800  loss 1.743  lr 5.81e-04  49K tok/s  26.9 min, ~39 min left
+step 4800/11800  loss 1.769  lr 5.72e-04  49K tok/s  27.5 min, ~39 min left
+step 4900/11800  loss 1.756  lr 5.63e-04  49K tok/s  28.0 min, ~38 min left
+step 5000/11800  loss 1.719  lr 5.53e-04  49K tok/s  28.6 min, ~38 min left
+  validation loss 1.757  sample: " I'm doing well, thanks for asking. How about you?"  (best, saved)
+step 5100/11800  loss 1.745  lr 5.44e-04  42K tok/s  29.2 min, ~43 min left
+step 5200/11800  loss 1.711  lr 5.34e-04  49K tok/s  29.8 min, ~37 min left
+step 5300/11800  loss 1.717  lr 5.24e-04  49K tok/s  30.4 min, ~36 min left
+step 5400/11800  loss 1.734  lr 5.15e-04  49K tok/s  30.9 min, ~35 min left
+step 5500/11800  loss 1.729  lr 5.05e-04  49K tok/s  31.5 min, ~35 min left
+  validation loss 1.725  sample: " I'm good, thanks. How are you?"  (best, saved)
+step 5600/11800  loss 1.731  lr 4.95e-04  42K tok/s  32.1 min, ~40 min left
+step 5700/11800  loss 1.689  lr 4.85e-04  49K tok/s  32.7 min, ~34 min left
+step 5800/11800  loss 1.726  lr 4.75e-04  49K tok/s  33.2 min, ~33 min left
+step 5900/11800  loss 1.680  lr 4.65e-04  49K tok/s  33.8 min, ~33 min left
+step 6000/11800  loss 1.697  lr 4.55e-04  49K tok/s  34.3 min, ~32 min left
+  validation loss 1.699  sample: " I'm doing well, thank you. How about you?"  (best, saved)
+step 6100/11800  loss 1.671  lr 4.45e-04  41K tok/s  35.0 min, ~38 min left
+step 6200/11800  loss 1.690  lr 4.35e-04  49K tok/s  35.5 min, ~31 min left
+step 6300/11800  loss 1.654  lr 4.25e-04  49K tok/s  36.1 min, ~31 min left
+step 6400/11800  loss 1.663  lr 4.15e-04  49K tok/s  36.7 min, ~30 min left
+step 6500/11800  loss 1.684  lr 4.05e-04  49K tok/s  37.2 min, ~29 min left
+  validation loss 1.672  sample: " I'm doing well, thank you. How about you?"  (best, saved)
+step 6600/11800  loss 1.647  lr 3.95e-04  42K tok/s  37.9 min, ~33 min left
+step 6700/11800  loss 1.668  lr 3.85e-04  49K tok/s  38.4 min, ~28 min left
+step 6800/11800  loss 1.644  lr 3.75e-04  49K tok/s  39.0 min, ~28 min left
+step 6900/11800  loss 1.640  lr 3.65e-04  49K tok/s  39.5 min, ~27 min left
+step 7000/11800  loss 1.636  lr 3.56e-04  49K tok/s  40.1 min, ~27 min left
+  validation loss 1.653  sample: " I'm doing well, thank you. How about you?"  (best, saved)
+step 7100/11800  loss 1.626  lr 3.46e-04  42K tok/s  40.7 min, ~30 min left
+step 7200/11800  loss 1.616  lr 3.36e-04  49K tok/s  41.3 min, ~26 min left
+step 7300/11800  loss 1.633  lr 3.27e-04  49K tok/s  41.8 min, ~25 min left
+step 7400/11800  loss 1.624  lr 3.17e-04  49K tok/s  42.4 min, ~24 min left
+step 7500/11800  loss 1.634  lr 3.08e-04  49K tok/s  42.9 min, ~24 min left
+  validation loss 1.628  sample: " I'm doing well, thank you. How about you?"  (best, saved)
+step 7600/11800  loss 1.607  lr 2.99e-04  42K tok/s  43.6 min, ~27 min left
+step 7700/11800  loss 1.587  lr 2.90e-04  49K tok/s  44.1 min, ~23 min left
+step 7800/11800  loss 1.594  lr 2.81e-04  49K tok/s  44.7 min, ~22 min left
+step 7900/11800  loss 1.599  lr 2.72e-04  49K tok/s  45.2 min, ~22 min left
+step 8000/11800  loss 1.598  lr 2.63e-04  49K tok/s  45.8 min, ~21 min left
+  validation loss 1.609  sample: " I'm doing well, thank you. How about you?"  (best, saved)
+step 8100/11800  loss 1.587  lr 2.54e-04  42K tok/s  46.4 min, ~24 min left
+step 8200/11800  loss 1.571  lr 2.46e-04  49K tok/s  47.0 min, ~20 min left
+step 8300/11800  loss 1.580  lr 2.37e-04  49K tok/s  47.5 min, ~19 min left
+step 8400/11800  loss 1.571  lr 2.29e-04  49K tok/s  48.1 min, ~19 min left
+step 8500/11800  loss 1.554  lr 2.21e-04  49K tok/s  48.7 min, ~18 min left
+  validation loss 1.592  sample: " I'm doing well, thank you. How are you?"  (best, saved)
+step 8600/11800  loss 1.560  lr 2.13e-04  43K tok/s  49.3 min, ~21 min left
+step 8700/11800  loss 1.551  lr 2.06e-04  49K tok/s  49.8 min, ~17 min left
+step 8800/11800  loss 1.556  lr 1.98e-04  49K tok/s  50.4 min, ~17 min left
+step 8900/11800  loss 1.540  lr 1.91e-04  49K tok/s  51.0 min, ~16 min left
+step 9000/11800  loss 1.553  lr 1.84e-04  49K tok/s  51.5 min, ~16 min left
+  validation loss 1.575  sample: " I'm doing well, thank you. How are you?"  (best, saved)
+step 9100/11800  loss 1.542  lr 1.77e-04  42K tok/s  52.2 min, ~17 min left
+step 9200/11800  loss 1.548  lr 1.70e-04  49K tok/s  52.7 min, ~14 min left
+step 9300/11800  loss 1.551  lr 1.64e-04  49K tok/s  53.3 min, ~14 min left
+step 9400/11800  loss 1.544  lr 1.57e-04  49K tok/s  53.8 min, ~13 min left
+step 9500/11800  loss 1.524  lr 1.51e-04  49K tok/s  54.4 min, ~13 min left
+  validation loss 1.561  sample: " I'm doing well, thank you. How about you?"  (best, saved)
+step 9600/11800  loss 1.556  lr 1.45e-04  42K tok/s  55.0 min, ~14 min left
+step 9700/11800  loss 1.517  lr 1.40e-04  49K tok/s  55.6 min, ~12 min left
+step 9800/11800  loss 1.519  lr 1.34e-04  49K tok/s  56.1 min, ~11 min left
+step 9900/11800  loss 1.522  lr 1.29e-04  49K tok/s  56.7 min, ~11 min left
+step 10000/11800  loss 1.517  lr 1.24e-04  49K tok/s  57.2 min, ~10 min left
+  validation loss 1.549  sample: " I'm doing well, thank you. How about you?"  (best, saved)
+step 10100/11800  loss 1.522  lr 1.19e-04  42K tok/s  57.9 min, ~11 min left
+step 10200/11800  loss 1.526  lr 1.15e-04  49K tok/s  58.4 min, ~9 min left
+step 10300/11800  loss 1.508  lr 1.11e-04  49K tok/s  59.0 min, ~8 min left
+step 10400/11800  loss 1.502  lr 1.07e-04  49K tok/s  59.5 min, ~8 min left
+step 10500/11800  loss 1.500  lr 1.03e-04  49K tok/s  60.1 min, ~7 min left
+  validation loss 1.538  sample: " I'm doing well, thank you. How about you?"  (best, saved)
+step 10600/11800  loss 1.530  lr 9.98e-05  42K tok/s  60.7 min, ~8 min left
+step 10700/11800  loss 1.514  lr 9.67e-05  49K tok/s  61.3 min, ~6 min left
+step 10800/11800  loss 1.514  lr 9.38e-05  49K tok/s  61.8 min, ~6 min left
+step 10900/11800  loss 1.508  lr 9.12e-05  49K tok/s  62.4 min, ~5 min left
+step 11000/11800  loss 1.498  lr 8.89e-05  49K tok/s  63.0 min, ~4 min left
+  validation loss 1.531  sample: " I'm doing well, thank you. How are you?"  (best, saved)
+step 11100/11800  loss 1.493  lr 8.68e-05  42K tok/s  63.6 min, ~4 min left
+step 11200/11800  loss 1.507  lr 8.50e-05  49K tok/s  64.2 min, ~3 min left
+step 11300/11800  loss 1.510  lr 8.35e-05  49K tok/s  64.7 min, ~3 min left
+step 11400/11800  loss 1.474  lr 8.22e-05  49K tok/s  65.3 min, ~2 min left
+step 11500/11800  loss 1.488  lr 8.13e-05  49K tok/s  65.8 min, ~2 min left
+  validation loss 1.525  sample: " I'm doing well, thank you. How are you?"  (best, saved)
+step 11600/11800  loss 1.490  lr 8.06e-05  42K tok/s  66.5 min, ~1 min left
+step 11700/11800  loss 1.497  lr 8.01e-05  49K tok/s  67.0 min, ~1 min left
+step 11800/11800  loss 1.503  lr 8.00e-05  49K tok/s  67.6 min, ~0 min left
+  validation loss 1.521  sample: " I'm doing well, thank you. How about you?"  (best, saved)

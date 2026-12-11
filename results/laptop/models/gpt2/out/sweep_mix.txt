@@ -1,0 +1,84 @@
+vocabulary ranked by mix: 41408 distinct tokens seen
+256 windows of 128
+unquantized, 128-token windows: ppl 48.77 (on the 8192-token common vocabulary's targets)
+4-bit g32 everywhere (today's GPT2.BIN): ppl 53.30, 67.3 MiB
+ppl with one layer dropped: L1 55.8, L3 60.4, L2 61.1, L7 61.1, L6 61.3, L9 62.7, L8 62.8, L5 63.5, L4 64.0, L10 67.2, L11 224.5, L0 2551.9
+  layers (4, 32, 4, 32) drop -: done (30 rows, 15 s)
+  layers (4, 32, 4, 32) drop [1]: done (60 rows, 30 s)
+  layers (4, 32, 4, 32) drop [1, 3]: done (90 rows, 45 s)
+  layers (4, 32, 4, 32) drop [1, 2, 3]: done (120 rows, 60 s)
+  layers (4, 32, 4, 32) drop [1, 2, 3, 7]: done (150 rows, 75 s)
+  layers (4, 64, 4, 64) drop -: done (180 rows, 90 s)
+  layers (4, 64, 4, 64) drop [1]: done (210 rows, 106 s)
+  layers (4, 64, 4, 64) drop [1, 3]: done (240 rows, 121 s)
+  layers (4, 64, 4, 64) drop [1, 2, 3]: done (270 rows, 136 s)
+  layers (4, 64, 4, 64) drop [1, 2, 3, 7]: done (300 rows, 151 s)
+  layers (4, 128, 4, 128) drop -: done (330 rows, 166 s)
+  layers (4, 128, 4, 128) drop [1]: done (360 rows, 182 s)
+  layers (4, 128, 4, 128) drop [1, 3]: done (390 rows, 197 s)
+  layers (4, 128, 4, 128) drop [1, 2, 3]: done (420 rows, 212 s)
+  layers (4, 128, 4, 128) drop [1, 2, 3, 7]: done (450 rows, 227 s)
+  layers (4, 32, 3, 16) drop -: done (480 rows, 242 s)
+  layers (4, 32, 3, 16) drop [1]: done (510 rows, 257 s)
+  layers (4, 32, 3, 16) drop [1, 3]: done (540 rows, 272 s)
+  layers (4, 32, 3, 16) drop [1, 2, 3]: done (570 rows, 288 s)
+  layers (4, 32, 3, 16) drop [1, 2, 3, 7]: done (600 rows, 302 s)
+  layers (4, 32, 3, 32) drop -: done (630 rows, 318 s)
+  layers (4, 32, 3, 32) drop [1]: done (660 rows, 333 s)
+  layers (4, 32, 3, 32) drop [1, 3]: done (690 rows, 348 s)
+  layers (4, 32, 3, 32) drop [1, 2, 3]: done (720 rows, 363 s)
+  layers (4, 32, 3, 32) drop [1, 2, 3, 7]: done (750 rows, 378 s)
+  layers (3, 16, 3, 16) drop -: done (780 rows, 394 s)
+  layers (3, 16, 3, 16) drop [1]: done (810 rows, 409 s)
+  layers (3, 16, 3, 16) drop [1, 3]: done (840 rows, 424 s)
+  layers (3, 16, 3, 16) drop [1, 2, 3]: done (870 rows, 439 s)
+  layers (3, 16, 3, 16) drop [1, 2, 3, 7]: done (900 rows, 454 s)
+  layers (3, 32, 3, 32) drop -: done (930 rows, 469 s)
+  layers (3, 32, 3, 32) drop [1]: done (960 rows, 484 s)
+  layers (3, 32, 3, 32) drop [1, 3]: done (990 rows, 499 s)
+  layers (3, 32, 3, 32) drop [1, 2, 3]: done (1020 rows, 514 s)
+  layers (3, 32, 3, 32) drop [1, 2, 3, 7]: done (1050 rows, 529 s)
+  layers (4, 32, 2, 16) drop -: done (1080 rows, 544 s)
+  layers (4, 32, 2, 16) drop [1]: done (1110 rows, 560 s)
+  layers (4, 32, 2, 16) drop [1, 3]: done (1140 rows, 575 s)
+  layers (4, 32, 2, 16) drop [1, 2, 3]: done (1170 rows, 590 s)
+  layers (4, 32, 2, 16) drop [1, 2, 3, 7]: done (1200 rows, 605 s)
+
+reference ppl (128-token windows): unquantized 48.77, today's 4-bit 53.30
+
+best 15 that fit in 46.0 MiB (by ppl):
+  attn 4b/g32 mlp 4b/g32 head 4b/g32 vocab  8192 drop 1        | cover 0.882 ppl    47.95 |  45.6 MiB  ~ 49.5 s/token
+  attn 4b/g32 mlp 4b/g32 head 4b/g64 vocab  8192 drop 1        | cover 0.882 ppl    48.08 |  45.4 MiB  ~ 49.5 s/token
+  attn 4b/g128 mlp 4b/g128 head 4b/g32 vocab  8192 drop -        | cover 0.882 ppl    48.79 |  45.6 MiB  ~ 53.7 s/token
+  attn 4b/g32 mlp 4b/g32 head 4b/g128 vocab  8192 drop 1        | cover 0.882 ppl    48.80 |  45.3 MiB  ~ 49.5 s/token
+  attn 4b/g128 mlp 4b/g128 head 4b/g64 vocab  8192 drop -        | cover 0.882 ppl    48.96 |  45.4 MiB  ~ 53.7 s/token
+  attn 4b/g128 mlp 4b/g128 head 4b/g128 vocab  8192 drop -        | cover 0.882 ppl    49.82 |  45.3 MiB  ~ 53.7 s/token
+  attn 4b/g32 mlp 4b/g32 head 3b/g16 vocab  8192 drop 1        | cover 0.882 ppl    49.88 |  45.2 MiB  ~ 49.5 s/token
+  attn 4b/g128 mlp 4b/g128 head 3b/g16 vocab  8192 drop -        | cover 0.882 ppl    51.06 |  45.2 MiB  ~ 53.7 s/token
+  attn 4b/g32 mlp 4b/g32 head 3b/g32 vocab  8192 drop 1        | cover 0.882 ppl    51.43 |  44.8 MiB  ~ 49.5 s/token
+  attn 4b/g64 mlp 4b/g64 head 4b/g32 vocab  8192 drop 1        | cover 0.882 ppl    51.56 |  43.2 MiB  ~ 49.5 s/token
+  attn 4b/g64 mlp 4b/g64 head 4b/g64 vocab  8192 drop 1        | cover 0.882 ppl    51.67 |  43.0 MiB  ~ 49.5 s/token
+  attn 4b/g64 mlp 4b/g64 head 4b/g128 vocab  8192 drop 1        | cover 0.882 ppl    52.50 |  43.0 MiB  ~ 49.5 s/token
+  attn 4b/g128 mlp 4b/g128 head 3b/g32 vocab  8192 drop -        | cover 0.882 ppl    52.78 |  44.8 MiB  ~ 53.7 s/token
+  attn 4b/g64 mlp 4b/g64 head 3b/g16 vocab  8192 drop 1        | cover 0.882 ppl    54.00 |  42.9 MiB  ~ 49.5 s/token
+  attn 4b/g64 mlp 4b/g64 head 4b/g32 vocab 12288 drop 1        | cover 0.918 ppl    54.04 |  45.0 MiB  ~ 51.3 s/token
+
+best that fits, per vocabulary size:
+  attn 4b/g64 mlp 4b/g64 head 3b/g32 vocab 50257 drop 1 2 3 7  | cover 1.000 ppl   282.60 |  45.8 MiB  ~ 56.0 s/token
+  attn 4b/g32 mlp 3b/g32 head 4b/g64 vocab 32768 drop 1 3      | cover 0.994 ppl   109.77 |  46.0 MiB  ~ 56.4 s/token
+  attn 4b/g64 mlp 4b/g64 head 4b/g128 vocab 24576 drop 1 3      | cover 0.981 ppl    73.19 |  45.9 MiB  ~ 52.7 s/token
+  attn 4b/g128 mlp 4b/g128 head 4b/g32 vocab 16384 drop 1        | cover 0.941 ppl    60.15 |  45.6 MiB  ~ 53.2 s/token
+  attn 4b/g64 mlp 4b/g64 head 4b/g32 vocab 12288 drop 1        | cover 0.918 ppl    54.04 |  45.0 MiB  ~ 51.3 s/token
+  attn 4b/g32 mlp 4b/g32 head 4b/g32 vocab  8192 drop 1        | cover 0.882 ppl    47.95 |  45.6 MiB  ~ 49.5 s/token
+
+speed/quality frontier (no faster config has lower ppl):
+  attn 4b/g32 mlp 4b/g32 head 4b/g64 vocab  8192 drop 1 2 3 7  | cover 0.882 ppl   194.36 |  33.9 MiB  ~ 37.0 s/token
+  attn 4b/g32 mlp 4b/g32 head 4b/g64 vocab  8192 drop 1 2 3    | cover 0.882 ppl   167.20 |  37.7 MiB  ~ 41.2 s/token
+  attn 4b/g32 mlp 4b/g32 head 4b/g32 vocab  8192 drop 1 3      | cover 0.882 ppl    57.85 |  41.8 MiB  ~ 45.3 s/token
+  attn 4b/g32 mlp 4b/g32 head 4b/g32 vocab  8192 drop 1        | cover 0.882 ppl    47.95 |  45.6 MiB  ~ 49.5 s/token
+  attn 4b/g32 mlp 4b/g32 head 3b/g16 vocab  8192 drop -        | cover 0.882 ppl    47.31 |  49.0 MiB  ~ 56.8 s/token
+  attn 4b/g32 mlp 4b/g32 head 4b/g128 vocab  8192 drop -        | cover 0.882 ppl    46.33 |  49.1 MiB  ~ 56.9 s/token
+  attn 4b/g32 mlp 4b/g32 head 4b/g64 vocab  8192 drop -        | cover 0.882 ppl    45.68 |  49.2 MiB  ~ 57.0 s/token
+  attn 4b/g32 mlp 4b/g32 head 4b/g32 vocab  8192 drop -        | cover 0.882 ppl    45.55 |  49.4 MiB  ~ 57.1 s/token
+
+all 1200 rows: /home/micha/Desktop/883_final_project/models/gpt2/out/sweep.csv

@@ -1,0 +1,19 @@
+fp16 wte columns: [496, 430, 36, 314, 374, 442, 6, 703]
+
+== q4 g32, 8 fp16 cols  67.7 MiB  ppl 35.47
+   > The 486 was a computer that was designed to run on computers.  The 486 was a computer that was designed to run on computers. 486-2 was another computer
+   > In a shocking finding, scientists discovered that the blood of a kitten can become so red, with a bright red colour, that it turns black from the moment it is buried.  
+
+== q4 g64, 8 fp16 cols  64.0 MiB  ppl 37.71
+   > The 486 was a computer that could handle 486 CPU at a time, but it looked awful on the iMac. To replace the 486 with a newer 2.2GHz
+   > In a shocking finding, scientists discovered that this gene was responsible for a whopping 80% of the genetic mutations in the brains of mice in the early stages of Parkinson's disease, which began
+
+== q4 g128, 8 fp16 cols  62.1 MiB  ppl 39.47
+   > The 486 was a computer that was designed to run on computers.  We used the 486 to find out where we could find the right software.  From there we
+   > In a shocking finding, scientists discovered that several major species of mammals are able to produce eggs with little or no variation in the structure of their chromosomes and are able to reproduce them naturally.
+
+format        MiB     ppl
+fp16         237.4   31.82
+q4 g32+8      67.7   35.47
+q4 g64+8      64.0   37.71
+q4 g128+8     62.1   39.47

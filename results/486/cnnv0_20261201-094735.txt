@@ -1,0 +1,7 @@
+cnn - CNN v0, tiny MNIST CNN for the 486
+[dbg] weights: 5994 floats (23976 bytes), checksum -37.305149
+[dbg] running 200 images, EXPECT.BIN found
+
+[dbg] image 0 logits: -4.8127 -4.8227 0.3993 0.7405 -13.6765 -7.4576 -17.6035 14.0375 -4.8145 -0.7449
+    50/200  acc 100.0%  elapsed 17.5s
+   100/200  acc 100.0%  elapsed 34.8s

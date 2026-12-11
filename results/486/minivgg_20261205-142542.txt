@@ -1,0 +1,40 @@
+cnnrun - generic CNN inference for the 486
+[dbg] visualizer attached (minivgg)
+[dbg] model: 10 ops, 491908 weights (1921.5 KB), 5 buffers x 32768 floats
+[dbg] weight checksum -1881.388880
+[dbg] 38.84M MACs per image
+[dbg] random sample of 100 from 100, seed 1 (repeat with -s 1)
+[dbg] running 100 images, EXPECT.BIN found
+
+[dbg] image 0 logits (first 10): -3.0946 -0.6205 1.1194 4.0555 0.9629 -2.5627 -4.8254 1.4145 -2.7744 -0.5930
+    10/100  acc 80.0%  elapsed 597s
+    20/100  acc 70.0%  elapsed 1194s
+    30/100  acc 66.7%  elapsed 1792s
+    40/100  acc 70.0%  elapsed 2390s
+    50/100  acc 72.0%  elapsed 2987s
+    60/100  acc 75.0%  elapsed 3584s
+    70/100  acc 72.9%  elapsed 4181s
+    80/100  acc 72.5%  elapsed 4779s
+    90/100  acc 73.3%  elapsed 5376s
+   100/100  acc 73.0%  elapsed 5974s
+
+=== results ===
+images:       100
+correct:      73 (73.00%)
+vs PyTorch:   0 mismatches
+wall time:    5973.9 s total, 59.74 s/image
+compute only: 5969.9 s total, 59.70 s/image, 0.651M MAC/s
+cpu time:     5175.6 s total, 51.76 s/image (this process only)
+
+per-op (avg per image):
+  #   op       out-shape         MACs        ms      %   cyc/MAC@33MHz
+  0   conv     32x32x32        884736    2627.6    4.4     98.0
+  1   conv     32x32x32       9437184   14665.4   24.6     51.3
+  2   maxpool  32x16x16             0      29.6    0.0
+  3   conv     64x16x16       4718592    7250.5   12.1     50.7
+  4   conv     64x16x16       9437184   14340.9   24.0     50.1
+  5   maxpool  64x8x8               0      17.2    0.0
+  6   conv     128x8x8        4718592    6879.3   11.5     48.1
+  7   conv     128x8x8        9437184   13551.7   22.7     47.4
+  8   maxpool  128x4x4              0       8.6    0.0
+  9   fc       100x1x1         204800     325.5    0.5     52.5

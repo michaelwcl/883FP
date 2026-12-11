@@ -1,0 +1,10 @@
+chatrun - chat model, fp16 weights, fp32 math
+[dbg] 8 layers, 6 heads, width 384, vocab 4096, local window 256 (mask 0), rank 0
+[dbg] prompt 9 tokens, 8 steps, EXPECT.BIN found
+
+<|user|> Hi! How are you today?<|bot|> I'm doing well, thank you.
+
+=== results ===
+vs PyTorch:   0 of 8 tokens differ, first-step logits max |diff| 6.91e-06
+wall time:    23.1 s/token
+cpu time:     21.0 s/token (this process only)

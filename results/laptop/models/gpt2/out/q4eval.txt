@@ -1,0 +1,27 @@
+
+== fp16  237.4 MiB  ppl 31.82
+   > The 486 was a computer that was designed to do tasks for a few people at a time.  The 486 was a computer that was designed to do tasks for a few
+   > In a shocking finding, scientists discovered that this group of neurons has a similar "bitter spot" on its surface to the brain's amygdala.  "Our results offer another tantal
+
+== q4 grow  59.8 MiB  ppl 685112.53  (50 matrices quantized)
+   > The 486 was a computer that Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey Comey
+   > In a shocking finding, scientists discovered Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika Zika
+
+== q4 g128  61.4 MiB  ppl 7478.86  (50 matrices quantized)
+   > The 486 was a computer that resided on a floppy drive. The drive's drive identifier resided at a drive identifier. The drive identifier resided at a drive. The drive identifier resided at
+   > In a shocking finding, scientists discovered a hydrogen-fueled hydrogen capsule's drive cluster's hydrogen deposits. Previously anorexital hydrogen deposits resided deep below the hydrogen bubbles and resided below
+
+== q4 g64  63.2 MiB  ppl 1771.13  (50 matrices quantized)
+   > The 486 was a computer that's a laptop. The processor. The drive. The ejection cover. The cover. The ejection cover. I. Matter. I. Matter
+   > In a shocking finding, scientists discovered a way to metabolically metabolIZE the drugs. Researchers envision a way that drugs and drugs metabolically metabolIZE and metabolIZE. Researchers envision a way
+
+== q4 g32  66.9 MiB  ppl 900.07  (50 matrices quantized)
+   > The 486 was a computer that's a mixture of a processor and a transistor. The processor's a transistor. The transistor's a transistor. The transistor's a transistor. The transistor
+   > In a shocking finding, scientists discovered a way to metabolically metabolize the drugs. The drugs work a mixture of a mixture of a mixture of a mixture of a mixture of a combination
+
+format      MiB     ppl
+fp16       237.4   31.82
+q4 grow     59.8 685112.53
+q4 g128     61.4 7478.86
+q4 g64      63.2 1771.13
+q4 g32      66.9  900.07

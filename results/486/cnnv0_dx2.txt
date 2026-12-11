@@ -1,0 +1,18 @@
+cnn - CNN v0, tiny MNIST CNN for the 486
+[dbg] weights: 5994 floats (23976 bytes), checksum -37.305149
+[dbg] random sample of 200 from 200, seed 1 (repeat with -s 1)
+[dbg] running 200 images, EXPECT.BIN found
+
+[dbg] image 0 logits: 2.1183 -14.4277 -5.6855 -6.2958 -9.4219 -1.7213 10.9726 -11.0632 1.6983 -6.8871
+    50/200  acc 100.0%  elapsed 8.6s
+   100/200  acc 100.0%  elapsed 17.0s
+   150/200  acc 99.3%  elapsed 25.4s
+   200/200  acc 99.5%  elapsed 33.8s
+
+=== results ===
+images:       200
+correct:      199 (99.50%)
+vs PyTorch:   0 mismatches
+wall time:    33.80 s total, 0.169 s/image
+compute only: 33.06 s total, 0.165 s/image, 6.05 images/s
+cpu time:     33.72 s total, 0.169 s/image (this process only)
