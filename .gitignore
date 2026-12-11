@@ -1,0 +1,8 @@
+/data/
+/models/*/bin/
+/models/*/out*/
+/models/mnist_cnn/dos/
+/models/mnist_cnn/linux/
+/viz/bin/
+__pycache__/
+*.pt
