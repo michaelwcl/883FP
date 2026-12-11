@@ -31,3 +31,15 @@ Run each step in the model's folder.
 ## Results
 - `results/486/`: run logs from the 486 (`cnnv0` = the generic CNN). Files ending `_dx2` and all `gpt2_*` logs are from the DX2-66; the others are from the DX-33.
 - `results/laptop/`: SODA-LLM training and distillation logs, GPT-2 sweep and quantization outputs.
+
+## Datasets
+The datasets are not in this repo because they are too large for GitHub: the CIFAR-100 archive
+(161MB) is over GitHub's 100MB file limit, and the prepared SODA training set is 369MB. SODA,
+WikiText-2 and GPT-2 are downloaded from Hugging Face by the scripts. MNIST and CIFAR-100:
+
+```
+mkdir -p data/mnist data/cifar100
+for f in train-images-idx3-ubyte train-labels-idx1-ubyte t10k-images-idx3-ubyte t10k-labels-idx1-ubyte; do
+  curl -L https://ossci-datasets.s3.amazonaws.com/mnist/$f.gz | gunzip > data/mnist/$f; done
+curl -L https://www.cs.toronto.edu/~kriz/cifar-100-binary.tar.gz | tar xz --strip-components=1 -C data/cifar100
+```
